@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(javac *.java)",
+      "Bash(java Main)",
+      "Bash(chcp.com)",
+      "Bash(java -XshowSettings:properties -version)",
+      "Bash(chcp.com 65001)",
+      "Bash(java -Dstdout.encoding=UTF-8 -Dfile.encoding=UTF-8 Main)",
+      "Bash(chcp.com 850)"
+    ]
+  }
+}

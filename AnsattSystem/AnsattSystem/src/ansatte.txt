@@ -1,0 +1,5 @@
+LEDER;Kari Hansen;45000;10000;Salg
+UTVIKLER;Ola Nordmann;40000;Java;5
+UTVIKLER;Per Jensen;38000;Python;2
+LEDER;Mona Berg;50000;12000;IT
+UTVIKLER;Lise Dahl;42000;Java;7
